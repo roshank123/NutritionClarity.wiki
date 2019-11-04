@@ -12,7 +12,7 @@ bs4 (beautiful-soup) <br /> <br />
 ## Command:  <br />
 python3 manage.py runserver --nothreading --noreload
 
-
+![](https://github.com/roshank123/NutritionClarity/blob/master/Screen%20Shot%202019-11-03%20at%209.17.16%20AM.png)
 
 
 
