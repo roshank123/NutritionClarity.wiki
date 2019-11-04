@@ -1,15 +1,16 @@
-# Welcome to the NutritionClarity wiki!
-Project runs in python 3.7
-# How to Run:
+# Welcome to the NutritionClarity wiki! <br />
+Project runs in python 3.7 <br />
+# How to Run: <br /> <br />
 
-## Packages to install:
-opencv@2
-django
-pygame
-pillow
-bs4 (beautiful-soup)
+## Packages to install: <br />
+opencv@2 <br />
+django <br />
+pygame <br />
+pillow <br />
+bs4 (beautiful-soup) <br /> <br />
 
-## Command: python3 manage.py runserver --nothreading --noreload
+## Command:  <br />
+python3 manage.py runserver --nothreading --noreload
 
 
 
